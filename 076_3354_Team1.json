@@ -305,7 +305,7 @@
             "widgets": {
             "comp1": {
                 "comp": "admin-actions",
-                "script":"http://localhost:4173/index.js",
+                "script":"https://YBTSAAP.github.io/Wx1-Web-Components/dist/index.js",
                 "attributes": {
                 "token": "$STORE.auth.accessToken"
                 }
